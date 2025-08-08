@@ -1,0 +1,42 @@
+export const products = [
+  {
+    id: 1,
+    name: "Wireless Mouse",
+    category: "Electronics",
+    price: 29.99,
+    description: "Smooth, responsive wireless mouse",
+    image: "https://via.placeholder.com/150",
+  },
+  {
+    id: 2,
+    name: "Running Shoes",
+    category: "Clothing",
+    price: 59.99,
+    description: "Comfortable running shoes for daily wear",
+    image: "https://via.placeholder.com/150",
+  },
+  {
+    id: 3,
+    name: "Water Bottle",
+    category: "Accessories",
+    price: 9.99,
+    description: "Reusable water bottle",
+    image: "https://via.placeholder.com/150",
+  },
+  {
+    id: 4,
+    name: "Bluetooth Speaker",
+    category: "Electronics",
+    price: 39.99,
+    description: "Portable speaker with deep bass",
+    image: "https://via.placeholder.com/150",
+  },
+  {
+    id: 5,
+    name: "T-shirt",
+    category: "Clothing",
+    price: 19.99,
+    description: "Cotton unisex t-shirt",
+    image: "https://via.placeholder.com/150",
+  },
+];
